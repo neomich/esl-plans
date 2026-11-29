@@ -5211,7 +5211,7 @@ const lessonsCatalog = [
         "isFree": false,
         "telegramRecap": null
     },
-    {
+        {
         "dateAdded": "2026-06-20",
         "title": "What's The Most Popular Age To Be?",
         "topics": [
@@ -5230,11 +5230,11 @@ const lessonsCatalog = [
         "keywords": "age ageing generations stereotypes b1 general english video life survey perspective profile old young values",
         "heading": "What's Inside 'What's The Most Popular Age To Be?'",
         "objectives": [
-            "Discuss stereotypes and misunderstandings between generations;",
-            "Debate attitudes toward ageing and different stages of life;",
-            "Watch a video exploring which age people consider the best time of their lives."
+            "identify and analyze common generational stereotypes through matching dialogues and picture situations",
+            "evaluate ageist cliches directed at older adults through a targeted video featuring a senior choir",
+            "interpret statistical data on ageism and discuss personal perspectives on life stages using a Vsauce video and gap-fill task"
         ],
-        "description": "In this lesson, students explore common stereotypes about older and younger generations, match critical comments to everyday situations, and discuss whether age-based assumptions are fair. They debate social expectations, changing values, and generational differences, then watch a video examining people's attitudes toward ageing and life satisfaction.\n\nStudents analyze survey results about perceptions of older adults, reflect on their own age and responsibilities, and share their opinions on what makes a particular period of life enjoyable. They can also do an extra vocabulary task (e.g. bristle at, wound up, assumptions, obligations, depend on).",
+        "description": "Page 1: Generational Dialogs & Aging Stereotypes\nThe lesson opens with a matching task where students pair quotes from older individuals with corresponding picture situations. Examples include complaints about buying avocado toast, walking 10 km to school uphill, or excessive gadget use. Students discuss the common thread in these statements, evaluating how aging shapes communication and identifying the generational divides that fuel these specific complaints.\n\nPage 2: Ageist Cliches & The Senior Choir Video\nStudents review a list of 34 common age-related cliches and commands directed at older adults (e.g., \"Don't be a boomer,\" \"Be vanilla,\" \"Conform to the norm,\" \"You're a has-been,\" \"Don't do fashion\"). They predict who typically says these phrases: the young or the old. To verify their answers, they watch a viral video featuring a choir of seniors singing the exact cliches they hear from younger people. This leads to a grounded discussion on how society talks down to the elderly and the impact of these stereotypes.\n\nPage 3: Aging Statistics & The Ideal Age (@Vsauce)\nStudents read statistics from a poll of 2,000 adults regarding ageism, noting that 33% of over-50s \"bristle at\" being called resistant to change, and 48% believe these stereotypes still exist due to limited intergenerational interactions. They review target vocabulary (bristle at, wound up by, put it down to). They then watch a @Vsauce video exploring the concept of the \"best age to be,\" complete a targeted gap-fill task based on the video's content, and conclude with a personal discussion evaluating their current age satisfaction, stress levels, and life responsibilities.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nGenerational Divide: Who typically says lines like \"Back in my day we walked 10 km to school\"? How do these phrases affect communication between age groups?\nCliche Impact: How does it feel when society tells older adults to \"be vanilla\" or \"conform to the norm\"?\nPersonal Reflection: On a scale of 1 to 10, how happy are you with your current age? Do you feel stressed by the obligations that come with it?\n🧠 Target Lexicon & Vocabulary Focus\nAgeism & Stereotype Terms: Has-been, boomer, be vanilla, conform to the norm, express delivery where the sun don't shine.\nReaction Vocabulary: Bristle at (show sudden annoyance), wound up by (made anxious or angry), put it down to (attribute a cause to).\n📺 Multimedia & Authentic Materials Included\nPage 2 Video Task: A viral video featuring a choir of seniors singing the exact ageist cliches and commands they hear from younger generations, used to verify the matching task.\nPage 3 Video Task: A Vsauce video exploring the psychological and statistical concept of the \"best age to be,\" paired with a targeted gap-fill comprehension exercise.\n⚠️ Critical Thinking Extension Work\nData Analysis: Students evaluate the poll data showing that 48% of older adults feel stereotypes persist due to limited interactions between generations, brainstorming ways to bridge this gap.\nLife Stage Evaluation: Students apply the lesson’s themes to their own lives, debating whether the \"ideal age\" is a fixed number or a mindset, and identifying which responsibilities they value most right now.",
         "mediaLabel": "The video links:",
         "links": [
             {
@@ -5249,6 +5249,8 @@ const lessonsCatalog = [
         "hasPdf": true,
         "hasAudio": false,
         "hasRar": true,
-        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/whats-the-most-popular-age-to-be.pdf"
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/whats-the-most-popular-age-to-be.pdf",
+        "isFree": false,
+        "telegramRecap": null
     }
 ];
