@@ -3348,7 +3348,7 @@ const lessonsCatalog = [
         "hasRar": true,
         "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/dyson.pdf"
     },
-    {
+        {
         "dateAdded": "2026-07-13",
         "title": "Eggs",
         "topics": [
@@ -3366,21 +3366,23 @@ const lessonsCatalog = [
         "visualSource": "images/a2_eggs.jpg",
         "keywords": "eggs poultry cooking Over Easy Poached Scrambled Ostrich Quail albumen chalazae choline selenium vitamin USDA idioms walk on eggshells nest egg golden goose a2 b1 food",
         "objectives": [
-            "Explore culinary preferences and cultural attitudes toward eggs and poultry through visual matching and discussion;",
-            "Learn the anatomical structure and nutritional benefits of eggs through targeted vocabulary and matching tasks;",
-            "Expand functional vocabulary by learning and applying 12 common English idioms related to eggs."
+            "identify common egg dishes and cooking methods through targeted matching tasks and personal discussion",
+            "match cultural egg traditions to specific countries and verify answers via a listening task",
+            "review basic egg anatomy, nutrition facts, and common egg myths through a video fact-checking activity",
+            "apply 12 common egg idioms in context through guided discussion or homework assignments"
         ],
-        "description": "In this lesson, students begin by examining pictures of various egg dishes (e.g., Over Easy, Poached, Scrambled) and different types of birds (e.g., Ostrich, Quail, Dove), discussing breakfast preferences and matching eggs to their corresponding birds.\n\nThe lesson transitions to the biological and nutritional aspects, where learners label a diagram of an egg's anatomy (e.g., albumen, chalazae, air cell) and match nutrients like choline, selenium, and vitamin B-12 to their specific health benefits.\n\nStudents complete a True/False quiz titled \"The Incredible Invaluable Egg,\" reading 12 surprising statements — ranging from USDA grading to the impact of a hen's emotional state on shell hardness — and watching a video to separate truths from \"scrambled lies.\"\n\nFinally, the class explores 12 egg-related idioms (e.g., to walk on eggshells, a nest egg, to kill the goose that lays the golden egg), matching them to definitions and using them in personal discussion questions.",
+        "description": "(This lesson features a modular design. Instructors can select specific pages or tasks to teach and omit others based on available class time and student proficiency.)\n\nPage 1: Morning Meals & Egg Dishes\nThe lesson opens with a visual review of various egg dishes. Students discuss their morning meal preferences, identify which dishes they would choose or avoid, and evaluate their general feelings about eggs as a breakfast ingredient. This sets a relatable, conversational foundation for the topic.\n\nPage 2: Cooking Methods & Bird Types\nStudents complete two matching tasks. First, they match eight cooking methods (Over Easy, Omelet, Scrambled, Fried, Poached, Soft Boiled, Baked, Hard Boiled) to their corresponding pictures. Second, they match egg types and sizes to images of specific birds (e.g., Ostrich, Quail, Duck, Turkey, Guinea fowl, Parakeet). This leads to a grounded discussion about which birds are farmed for eggs, local availability, and personal preferences for runny versus firm yolks.\n\nPage 3: \"Eggs-United\" Cultural Traditions\nThe focus shifts to global customs. Students match six countries (Germany, Mexico, China, France, Ukraine, Greece) to their unique cultural uses of eggs, such as decorating Easter egg trees, smashing cascarones, or painting pysanky. They then listen to an audio track to verify their matches and discuss how these traditions reflect local history and celebrations.\n\nPage 4: Egg Anatomy, Nutrition & Fact-Checking\nStudents review basic English terms for egg anatomy (e.g., yolk, albumen, chalazae, air cell). They then match specific nutrients (e.g., Choline, Vitamin A, Iron, Calcium) to their perceived health benefits (e.g., brain health, vision, muscle repair). Finally, students read 12 True/False statements about egg facts (e.g., \"Shell color is determined solely by the hen's breed,\" \"Free-range eggs have 3-4 times more vitamin D,\" \"Grade B eggs are used for liquid products\"). They predict the answers, then watch a video to check their accuracy and separate myth from reality.\n\nPage 5: 12 Egg Idioms & Application\nThe lesson concludes with a focus on figurative language. Students match 12 common egg idioms (e.g., a good egg, a bad egg, to have egg on your face, a nest egg, to walk on eggshells, a tough egg to crack, to kill the goose that lays the golden egg, you can't make an omelet without breaking eggs, an egghead, to over-egg the pudding, a chicken and egg situation) to their definitions. They then apply these idioms in targeted discussion questions, which can also be assigned as a structured homework task.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nPersonal Preferences: Which egg dish reminds you most of your childhood meals? Do you prefer eggs cooked soft and runny or firm and well-done?\nCultural Customs: Have you ever participated in any of the egg traditions mentioned, like painting eggs for Easter or birthdays?\nIdiom Application: Who is the most \"good egg\" you know? Have you ever had to \"walk on eggshells\" around someone at work or school?\n🧠 Target Lexicon & Vocabulary Focus\nCooking Methods: Over Easy, Omelet, Scrambled, Fried, Poached, Soft Boiled, Baked, Hard Boiled.\nBird Types: Ostrich, Quail, Duck, Turkey, Guinea fowl, Parakeet, Rhode Island Red Chicken.\nEgg Anatomy: Yolk, outer shell membrane, vitelline membrane, inner membrane, air cell, albumen, chalazae.\nEgg Idioms: A good/bad egg, have egg on your face, put all your eggs in one basket, a nest egg, walk on eggshells, a tough egg to crack, kill the goose that lays the golden egg, can't make an omelet without breaking eggs, an egghead, over-egg the pudding, a chicken and egg situation.\n🎧 Multimedia & Authentic Materials Included\nPage 3 Audio Task: A targeted listening exercise where students verify their matches between six countries (Germany, Mexico, China, France, Ukraine, Greece) and their specific egg-related cultural traditions.\nPage 4 Video Task: A fact-checking video where students verify their predictions on 12 True/False statements about egg science, including USDA grading, shell color genetics, and the nutritional impact of free-range farming.\n⚠️ Critical Thinking Extension Work\nModular Flexibility: Tutors can easily adapt this lesson by assigning Page 5 as independent homework if class time is limited, or by focusing solely on the cultural and nutritional aspects for a science-integrated English lesson.\nMyth vs. Fact Analysis: Students evaluate the 12 True/False statements to identify common misconceptions about food (e.g., the belief that shell color indicates nutritional value) and discuss how dietary myths spread.",
         "pdfUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/materials/a2_eggs.pdf",
         "audioUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/audio/a2_eggs_united.mp3",
         "rarUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/zips/a2_eggs.rar",
         "mediaLabel": "The video links:",
         "links": [
             {
-                "label": "Video",
+                "label": "Link 1",
                 "url": "https://www.youtube.com/watch?v=ob2XRPezeyI"
             }
-        ]
+        ],
+        "telegramRecap": null
     },
     {
         "dateAdded": "2026-07-13",
