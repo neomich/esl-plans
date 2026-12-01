@@ -6,7 +6,14 @@
     <atom:link href="https://esl-plans.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>New ESL lesson plans and articles for teachers of adult learners. One teacher, 100+ plans, A2-C1.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:22:12 GMT</lastBuildDate>
+    <item>
+        <title>Ask vs Guess Culture</title>
+        <link>https://esl-plans.com/lessons/ask-vs-guess-culture</link>
+        <guid isPermaLink="true">https://esl-plans.com/lessons/ask-vs-guess-culture</guid>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        <description>Page 1: Communication Styles Test &amp; Vocabulary The lesson opens with a 12-question diagnostic test presenting common social dilemmas (e.g., splitting an Airbnb, dealing with a toxic ex, or handling a bad haircut). Students choose between Option A (indirect hints) and Option B (direct statements). Alongside this, they c</description>
+    </item>
     <item>
         <title>Petty Crimes &amp; System Loopholes</title>
         <link>https://esl-plans.com/lessons/petty-crimes-system-loopholes</link>
@@ -349,13 +356,6 @@
         <guid isPermaLink="true">https://esl-plans.com/lessons/kisses</guid>
         <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
         <description>&apos;A Kiss to Build a Dream On&apos;, iconic kisses, dating vocabulary and the so-called kissing recession. B1-B2 listening lesson, 60-90 min.</description>
-    </item>
-    <item>
-        <title>Mac VS Windows</title>
-        <link>https://esl-plans.com/lessons/mac-vs-windows</link>
-        <guid isPermaLink="true">https://esl-plans.com/lessons/mac-vs-windows</guid>
-        <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-        <description>Mac or Windows? Advanced comparatives, fifteen computer terms and the great operating-system debate. A2-B1 adult lesson, 60-90 min, free.</description>
     </item>
 </channel>
 </rss>
