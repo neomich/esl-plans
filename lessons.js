@@ -6,6 +6,48 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-01",
+        "title": "Ask vs Guess Culture",
+        "topics": [
+            "psychology",
+            "society",
+            "work",
+            "life"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b2",
+        "levelLabel": "B2",
+        "duration": "60-90 min",
+        "visualSource": "images/b2_ask_vs_guess_culture.jpg",
+        "keywords": "ask vs guess culture psychology society work life b2",
+        "objectives": [
+            "identify personal communication styles by evaluating real-life scenarios involving direct and indirect communication",
+            "apply targeted vocabulary related to conflict, boundaries, and social dynamics in everyday situations",
+            "analyze the professional consequences of Ask and Guess cultures through targeted audio and video comprehension tasks"
+        ],
+        "description": "Page 1: Communication Styles Test & Vocabulary\nThe lesson opens with a 12-question diagnostic test presenting common social dilemmas (e.g., splitting an Airbnb, dealing with a toxic ex, or handling a bad haircut). Students choose between Option A (indirect hints) and Option B (direct statements). Alongside this, they complete a vocabulary matching task with 19 practical phrases, such as short on cash, burned out, driving you up the wall, vague, moody, and ruin the vibe. Students then calculate their test results to identify as an \"Asker,\" \"Guesser,\" or \"Switcher,\" followed by a grounded discussion on their personal communication habits and how they handle awkward situations.\n\nPage 2: Cultural Behaviors, Audio & Workplace Video\nStudents begin by matching 10 typical behaviors to either Ask Culture or Guess Culture (e.g., \"They test the waters before making a move\" vs. \"They expect others to speak up\"). They then listen to an audio conversation between two friends, Gianna and Camila, answering targeted comprehension questions about their differing approaches to favors, body language, and honesty. Finally, the class watches a short video featuring business coach Sam Wilcke explaining how these communication styles impact career advancement. Students complete a comprehension task covering topics like missed promotions and handling rejection, concluding with a discussion on how to navigate workplace dynamics and advocate for themselves.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nReading the Room: How good are you at figuring out what someone actually wants when they refuse to say it directly? What cues do you look for?\nDirect Feedback: Do you appreciate it when people tell you straight up that you are wrong, or do you prefer a softer approach?\nWorkplace Tactics: In your opinion, is CC'ing a boss to prove a point a smart move or a cheap trick? Why shouldn't you expect your manager to guess your goals?\n🧠 Target Lexicon & Vocabulary Focus\nEveryday Conflict Terms: Short on cash, drained, burned out, glare, mutter, vague, bold, driving you up the wall, moody, ask straight out.\nAction Phrases: Point out, figure out, tell straight up, taking credit for, CC'ing, pull someone aside, cut it out, splitting, ruin the vibe.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Audio Task: A targeted listening exercise featuring a conversation between Gianna and Camila, requiring students to identify who uses which communication strategy in specific scenarios (e.g., asking for a better desk, showing tiredness via body language).\nPage 2 Video Task: A short clip featuring business coach Sam Wilcke discussing the real-world career consequences of Ask and Guess cultures, paired with comprehension questions about asking for raises and handling a \"no.\"\n⚠️ Critical Thinking Extension Work\nBehavior Analysis: Students evaluate the 10 listed behaviors to determine which culture they naturally align with, debating whether \"testing the waters\" is polite or passive-aggressive.\nProfessional Application: Students draft a direct, professional script for a common workplace scenario (e.g., asking for a deadline extension or addressing a colleague taking credit for their work), applying the \"Asker\" framework to build confidence.",
+        "telegramRecap": "Are you an Asker or a Guesser? Test your communication style, review key phrases, and explore how these cultures affect professional growth.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=K-DP-vnzu-4"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/ask-vs-guess-culture.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-11-27",
         "title": "Petty Crimes & System Loopholes",
         "topics": [
