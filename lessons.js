@@ -6,6 +6,46 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-02",
+        "title": "Physical vs Digital Hoarding",
+        "topics": [
+            "psychology",
+            "society",
+            "technology"
+        ],
+        "isFree": true,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "a2-b1",
+        "levelLabel": "A2-B1",
+        "duration": "60-90 min",
+        "visualSource": "images/a2_digital_hoarding.jpg",
+        "keywords": "physical vs digital hoarding psychology society technology a2-b1",
+        "objectives": [
+            "distinguish between physical hoarding and digital clutter through historical case studies and modern statistics",
+            "practice listening for specific numerical data related to cloud storage and device usage",
+            "evaluate personal digital habits and discuss strategies for managing online files and reducing screen-related stress"
+        ],
+        "description": "Page 1: The Collyer Brothers\nThe lesson opens by examining extreme physical hoarding through a series of photographs. Students then read the true story of Homer and Langley Collyer, two brothers in 1940s New York whose mansion became a dangerous maze of junk. As they read, students fill in the gaps with missing numbers and then listen to an audio track to verify their answers. This section concludes with a follow-up discussion on the topic of physical hoarding.\n\nPage 2: Digital Detox & Video Analysis\nStudents begin by reading short captions that compare physical hoarding to digital hoarding. Next, they examine eight key statistics about digital habits - such as the average smartphone user having 2,795 photos, or over 62% of cloud users paying monthly fees for extra storage - alongside figures for unread emails and open browser tabs. This leads into a personalized discussion where students reflect on the statistics and compare them to their own habits.\nFollowing the discussion, students watch a short video exploring the psychological impact of digital clutter and the benefits of a \"digital detox.\" They analyze real-world examples of how excessive files slow down devices and increase mental fatigue, then answer multiple-choice comprehension questions. Afterward, the class debates targeted statements such as \"Deleting old photos feels like deleting memories\" and \"A messy phone means a messy mind.\" Finally, students share which tips from the video they find easiest to try today - like setting bookmark limits or attempting a 24-hour screen-free challenge - and reflect on whether they could survive a day with zero notifications.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nPhysical vs. Digital: How is keeping thousands of unread emails different from keeping stacks of old newspapers? Which feels more stressful to you?\nMemory Deletion: Do you agree that \"deleting old photos feels like deleting memories\"? Why do people hold onto digital files they never look at?\nThe 24-Hour Challenge: Could you survive a 24-hour digital detox with zero screens? What would be the hardest part for you?\n🧠 Target Lexicon & Vocabulary Focus\nHoarding Terms: Hoarder, clutter, junk, trap, maze, let go.\nDigital Storage Terms: Cloud storage, external drives, inbox, browser tabs, notifications, sluggish, anxiety, productivity, limit.\n🎧 Multimedia & Authentic Materials Included\nPage 1 Audio Task: A targeted listening exercise where students verify their guessed numbers for eight digital habit statistics (e.g., 2,795 photos, 1,000+ unread emails, 15 open tabs).\nPage 2 Video Task: A short educational video on the psychology of digital hoarding, paired with a discussion on practical tips for organizing files and reducing digital stress.\n⚠️ Critical Thinking Extension Work\nStatistical Reality Check: Students compare their own digital habits (e.g., number of photos, unread texts) to the global averages heard in the audio, evaluating if they fall into the \"digital hoarder\" category.\nDetox Strategy Planning: Students identify one specific digital habit they want to change (e.g., closing unused tabs, unsubscribing from newsletters) and draft a simple plan to implement it this week.",
+        "telegramRecap": "Do you have 2,795 photos? Explore digital hoarding, practice listening, and watch a video on the benefits of a digital detox.",
+        "pdfUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/materials/a2_digital_hoarding.pdf",
+        "audioUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/audio/a2_digital_hoarding_collyer_brothers.mp3",
+        "rarUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/zips/a2_digital_hoarding.rar",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=8YyQ7DxoR8c"
+            }
+        ]
+    },
+
+
+
+    {
         "dateAdded": "2026-12-01",
         "title": "Ask vs Guess Culture",
         "topics": [
