@@ -6,7 +6,14 @@
     <atom:link href="https://esl-plans.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>New ESL lesson plans and articles for teachers of adult learners. One teacher, 100+ plans, A2-C1.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:41:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:20:46 GMT</lastBuildDate>
+    <item>
+        <title>Feeling stuck? Unfuck Your Life!</title>
+        <link>https://esl-plans.com/lessons/feeling-stuck-unfuck-your-life</link>
+        <guid isPermaLink="true">https://esl-plans.com/lessons/feeling-stuck-unfuck-your-life</guid>
+        <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+        <description>Page 1: Defining &quot;Stuck&quot; &amp; Real-Life Scenarios The lesson opens by defining what it means to feel stuck - a sense of being frozen in place despite wanting to move forward. Students match pictures to nine common scenarios where people feel trapped, such as financial debt, toxic relationships, chronic illness, creative b</description>
+    </item>
     <item>
         <title>Physical vs Digital Hoarding</title>
         <link>https://esl-plans.com/lessons/physical-vs-digital-hoarding</link>
@@ -349,13 +356,6 @@
         <guid isPermaLink="true">https://esl-plans.com/lessons/chatgpt-issues</guid>
         <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
         <description>AI ethics, elderly-care robots and thirteen real problems with the technology, plus six ways it actually helps. B2-C1, 60-90 min.</description>
-    </item>
-    <item>
-        <title>My Hot Gran</title>
-        <link>https://esl-plans.com/lessons/my-hot-gran</link>
-        <guid isPermaLink="true">https://esl-plans.com/lessons/my-hot-gran</guid>
-        <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-        <description>A 64-year-old fitness influencer with 35,000 followers: age stereotypes, likes and dislikes, real stories. B1-B2 adults, 60-90 min.</description>
     </item>
 </channel>
 </rss>
