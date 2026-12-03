@@ -6,6 +6,49 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-03",
+        "title": "Feeling stuck? Unfuck Your Life!",
+        "topics": [
+            "society",
+            "work",
+            "business",
+            "life"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b1-b2",
+        "levelLabel": "B1-B2",
+        "duration": "90 min",
+        "visualSource": "images/b1_stuck.jpg",
+        "keywords": "feeling stuck? unfuck your life! society work business life b1-b2",
+        "objectives": [
+            "identify common situations where people feel \"stuck\" in life or career and discuss strategies for overcoming them",
+            "analyze real-world experiences of workplace stagnation through a targeted Reddit post reading task",
+            "evaluate psychological and environmental factors that contribute to feeling trapped using a video analysis and podcast listening task",
+            "apply practical self-improvement steps from a guide on how to \"unfuck your life\" through discussion and reflection"
+        ],
+        "description": "Page 1: Defining \"Stuck\" & Real-Life Scenarios\nThe lesson opens by defining what it means to feel stuck - a sense of being frozen in place despite wanting to move forward. Students match pictures to nine common scenarios where people feel trapped, such as financial debt, toxic relationships, chronic illness, creative blocks, and career stagnation. They then discuss personal experiences with these situations, sharing how they escaped them (or dealt with them) and whether friends or family helped them pull out of the rut.\n\nPage 2: The Reddit Post & Workplace Statistics\nStudents read a real Reddit post titled \"I feel stuck and it sucks,\" where a user describes moving from corporate to non-profit work only to feel like an outsider in a toxic environment. They answer targeted comprehension questions about why the user initially liked the job, why they now feel unhappy, and how their failed job search is affecting their mental health. The class then reviews statistics showing that 52% of employees feel stuck and 44% report working in toxic environments, leading to a grounded discussion on whether students have ever felt like a \"fish out of water\" at work.\n\nPage 3: Video Analysis & Podcast Listening\nThe focus shifts to breaking free from mental ruts. Students watch a video featuring Joey who discusses how algorithms create \"digital grooves\" by feeding similar content daily, leading to isolation and pessimism. They answer five multiple-choice questions about how new experiences, cleaning physical spaces, and joining groups can help expand one's \"mental square footage.\" The class discusses the value of helping others as a way to find meaning, reflecting on times when contributing to a group or project helped pull them out of a personal slump. \n\nPage 4: Discussion & Application\nNext, students listen to a short podcast about Christopher Canwell’s book Unfuck Your Life, taking notes on the four specific steps to freedom. They then read a list of \"10 Things You Can Do Today to Unfuck Your Life\" (e.g., turning off noise, saying no without guilt, tracking spending) and discuss which actions are realistic for them to accomplish immediately.\nThe lesson concludes with a deep dive into the connection between physical space and mental state. Students debate whether a messy room leads to a messy headspace and share examples of how isolation has affected their mood. They evaluate the \"10 Steps\" list, identifying which actions are impossible for them right now and why. \n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nPersonal Ruts: Have you ever been stuck in a job or situation? How did you escape it, or are you still dealing with it?\nDigital Grooves: Have you ever been trapped in a loop where algorithms feed you the same content day after day? How did that affect your mood?\nPhysical vs. Mental Space: Do you feel like a messy room gives you a messy headspace? Have you noticed this connection in your own life?\nHelping Others: Has there ever been a time when contributing to a group or project helped pull you out of a personal slump?\n🧠 Target Lexicon & Vocabulary Focus\nStuck Situations: Financial debt, toxic relationship, family conflicts, mental health struggles, chronic illness, creative block, unemployment, career stagnation.\nWorkplace Terms: Fish out of water, outsider, loner, fever dream, onboarding, toxic environment, career stagnation, poor management.\nSelf-Improvement Actions: Turn off the noise, say no without guilt, move your body, honest conversation, morning routine, track spending, declutter, forgive yourself, hell yes list.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Reading Task: A real Reddit post detailing a user’s experience with a toxic non-profit job and failed job search, paired with comprehension questions.\nPage 3 Video Task: A video analysis featuring Joey discussing how algorithms, isolation, and physical space contribute to feeling stuck, followed by a 5-question multiple-choice quiz.\nPage 3 Audio Task: A podcast segment outlining the four steps to freedom from Christopher Canwell’s book, requiring students to take structured notes.\n⚠️ Critical Thinking Extension Work\nAction Evaluation: Students critically evaluate the \"10 Things You Can Do Today\" list, distinguishing between immediate, low-effort changes (like unfollowing stressful accounts) and long-term structural shifts (like tracking spending or building routines).\nAlgorithm Awareness: Debating how social media algorithms contribute to a sense of stagnation by limiting exposure to new ideas, and brainstorming manual ways to \"break the groove\" (e.g., intentionally seeking opposing viewpoints or new hobbies).",
+        "telegramRecap": "Feel stuck? Analyze a Reddit post on career stagnation, watch a video on breaking mental ruts, and review 10 steps to unfuck your life.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=I0biBk4Y8Qg"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/feeling-stuck-unfuck-your-life.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-02",
         "title": "Physical vs Digital Hoarding",
         "topics": [
