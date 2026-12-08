@@ -6,6 +6,47 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-08",
+        "title": "International Cuisine: Sushi",
+        "topics": [
+            "food",
+            "grammar"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "a2-b1",
+        "levelLabel": "A2-B1",
+        "duration": "60-90 min",
+        "visualSource": "images/a2_sushi.jpg",
+        "keywords": "international cuisine: sushi food grammar a2-b1",
+        "objectives": [
+            "identify and compare 12 popular international dishes using comparative and superlative grammar structures",
+            "trace the historical timeline of sushi through a targeted audio podcast and matching task",
+            "apply the Past Simple Passive voice to describe historical food preparation and complete a structured writing assignment",
+            "learn authentic sushi-eating etiquette from a professional Japanese chef via video comprehension"
+        ],
+        "description": "Page 1: Global Cuisines & Comparatives\nThe lesson opens by matching 12 famous international dishes (e.g., Italian Pizza, Mexican Tacos, Japanese Sushi, Thai Pad Thai, Vietnamese Pho) to their corresponding countries and pictures. Students discuss their personal favorites and practice forming comparative and superlative sentences (e.g., \"Pho is lighter than ramen\"). They then review a chart of the most popular international cuisines in the USA, brainstorm additional global dishes, and create a personal popularity ranking for the international foods available in their own city or country.\n\nPage 2: Sushi History Podcast & Timeline\nStudents listen to a podcast detailing the history of sushi, following a chronological timeline from 3500 BC to 1972. This task provides natural practice for pronouncing years in English. They answer six targeted comprehension questions about the origins of the dish, such as why early fish was packed in salt, what material the first chopsticks were made from, and why the California Roll was invented with rice on the outside. Afterward, they match five distinct types of sushi (Nigiri, Maki, Uramaki, Temaki, Sashimi) to their correct pictures and definitions.\n\nPage 3: Past Simple Passive Grammar & Application\nThe podcast serves as a natural context for reviewing the Past Simple Passive (Object + was/were + past participle). Students analyze why the passive voice is used when the action or object is more important than the person who did it. They complete an 8-sentence gap-fill exercise using verbs from the audio (e.g., pack, make, introduce, roll). The page concludes with a homework assignment requiring students to write a short history of a popular traditional dish from their own country, using the Past Simple Passive at least four to five times.\n\nPage 4: Sushi Etiquette & Chef Video\nThe lesson transitions to a video featuring Tokyo sushi chef Naomichi Yasuda explaining the proper way to eat sushi. Before watching, students discuss their own sushi-eating habits, such as using chopsticks versus fingers and how they use ginger, wasabi, and soy sauce. During the video, they complete an 8-word summary gap-fill (using fingers, rice, sweet, shake, fish, counter, ginger, one) to capture the chef's key rules. The class wraps up by debating the chef's tips, evaluating his sense of humor, and discussing whether they would visit his restaurant in Tokyo.\n \n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nLocal Rankings: Which international cuisines are the most popular in your city, and why do you think they rank so high?\nHistorical Surprises: Which fact from the sushi timeline surprised you the most, and why?\nChef's Rules: Which of Chef Yasuda’s tips were completely new to you, and which ones will you actually follow next time you eat sushi?\nChef Personality: Do you prefer a serious, strictly professional chef, or is it better when a chef has a strong sense of99 humor?\n🧠 Target Lexicon & Vocabulary Focus\nGlobal Dishes: Pizza, Tacos, Dumplings, Sushi, Ramen, Butter Chicken, Pad Thai, Gyros, Croissants, Pho, Paella, Fish and Chips.\nSushi Types: Nigiri (hand-pressed), Maki (rolled in seaweed), Uramaki (rice on the outside), Temaki (cone-shaped), Sashimi (sliced raw fish).\nGrammar Focus: Past Simple Passive (was/were + past participle), Comparatives (lighter than, spicier), Superlatives (the best, the most popular).\n🎧 Multimedia & Authentic Materials Included\nPage 2 Audio Task: A targeted listening exercise tracing the history of sushi from 3500 BC to 1972, paired with a 6-question comprehension check and a 5-item matching task for sushi types.\nPage 4 Video Task: A video featuring Tokyo sushi chef Naomichi Yasuda demonstrating proper sushi etiquette, accompanied by an 8-word summary gap-fill task.\n⚠️ Critical Thinking Extension Work\nHomework Application: Students independently research and draft a short narrative about the history of a national dish from their home country, deliberately applying the Past Simple Passive to describe how ingredients were prepared, cooked, or served in the past.\nCultural Etiquette Analysis: Students evaluate the specific rules of Japanese dining (e.g., never shaking extra soy sauce off the sushi, eating ginger on its own) and discuss how dining etiquette varies across different cultures they have experienced.",
+        "telegramRecap": "Match global dishes, trace sushi history via audio, practice the Past Simple Passive, and learn proper sushi etiquette from a Tokyo chef.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=pzAYPLetuPE"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/international-cuisine-sushi.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-03",
         "title": "Feeling stuck? Unfuck Your Life!",
         "topics": [
