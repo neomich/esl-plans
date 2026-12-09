@@ -5226,7 +5226,7 @@ const lessonsCatalog = [
         "hasRar": true,
         "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/confusing-english-language.pdf"
     },
-    {
+        {
         "dateAdded": "2026-06-26",
         "title": "The Movie Industry of the Future",
         "topics": [
@@ -5249,7 +5249,7 @@ const lessonsCatalog = [
             "Evaluate the current state and emotional potential of AI-generated video content;",
             "Identify and correctly order adjectives when describing cinematic experiences."
         ],
-        "description": "In this lesson, students begin by examining data on high-budget blockbusters (e.g., Star Wars, Fast X) to debate whether massive spending guarantees quality or if critics and audiences often disagree.\n\nThey then explore the future of filmmaking through AI, watching a viral \"uncanny\" spaghetti video and an AI-generated short film (Zombie Scavenger) to sequence plot events and discuss whether artificial storytelling can truly evoke emotion.\n\nThe lesson transitions into linguistic precision with adjective order rules, where students practice arranging multiple descriptors (opinion, size, age, etc.) for famous films like The Matrix and Parasite. Finally, students read about the essential ingredients of great cinema — such as memorable characters and thought-provoking themes — and reflect on what makes a movie exceptional beyond its budget or technology.",
+        "description": "Page 1: Blockbuster Budgets & Box Office\nThe lesson opens with a visual review of some of the most expensive movies ever made, such as Star Wars: The Force Awakens. Students examine the production budgets, box office returns, and shooting times. They discuss targeted questions about where massive budgets are allocated, whether they agree more with professional critics or regular audiences, and how financial scale impacts the final cinematic product.\n\nPage 2: AI Video Evolution & Short Film Comprehension\nStudents read about the viral March 2023 AI-generated video of \"Will Smith eating spaghetti,\" noting its bizarre and uncanny nature. They compare this original clip to a 2026 remake to track the rapid technological progress in AI video generation. Next, students watch the AI-generated short film Zombie Scavenger. They complete a chronological ordering task with six plot events to verify their comprehension. This is followed by reading real YouTube comments about the film, sparking a debate on whether AI storytelling can be genuinely emotional and assessing the future potential of AI cinematography.\n\nPage 3: Adjective Order & Film Critique\nThe focus shifts to descriptive grammar. Students read a text titled \"What Makes a Great Movie So Great,\" which breaks down elements like memorable characters, cinematic visuals, and captivating soundtracks. They identify highlighted descriptive phrases and review the grammatical rule for ordering multiple adjectives before a noun (Opinion, Size, Age, Shape, Color, Origin, Material, Purpose). Students then apply this rule by rewriting jumbled descriptions of popular films (e.g., The Matrix, Fight Club, Parasite, Avatar) into the correct grammatical order.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nBudget Allocation: Where do you think the $535 million budget for Star Wars: The Force Awakens actually went? Does a high budget guarantee a good movie?\nAI Progress: How does the 2026 remake of the Will Smith video compare to the 2023 original? What specific improvements do you notice?\nCinematic Emotion: Can an AI-generated film like Zombie Scavenger ever make an audience genuinely cry or feel suspense, or is it just a technical showcase?\n🧠 Target Lexicon & Vocabulary Focus\nAI & Film Terms: Bizarre, uncanny, benchmark, post-apocalyptic, scavenger, consistency, cinematic visuals, captivating soundtrack.\nAdjective Order Categories: Opinion (iconic, brilliant), Size (huge, small), Age (futuristic, modern), Shape (round, flat), Color (dark, bright), Origin (American, French), Material (wooden, metal), Purpose (action, cooking).\n📺 Multimedia & Authentic Materials Included\nPage 2 Video/Reading Task: A comparative analysis of the 2023 viral \"Will Smith eating spaghetti\" AI video and its 2026 updated version, followed by viewing the AI-generated short film Zombie Scavenger.\nPage 2 Comprehension Task: A 6-step chronological ordering exercise based on the Zombie Scavenger plot, paired with real YouTube comment analysis.\n⚠️ Critical Thinking Extension Work & Homework\nGrammar Application: Students actively rearrange jumbled adjectives in movie descriptions (e.g., turning \"an (iconic, action, futuristic) movie\" into \"an iconic, futuristic, action movie\") to internalize the 8-step adjective order rule.\nHomework Assignment: Students must write a short paragraph describing their 3 favorite movies. For each movie, they are required to use at least 3 adjectives in the correct grammatical order (e.g., \"a brilliant, modern, American sci-fi thriller\") to practice the target grammar in a personalized, creative context.",
         "mediaLabel": "The video links:",
         "links": [
             {
@@ -5264,7 +5264,9 @@ const lessonsCatalog = [
         "hasPdf": true,
         "hasAudio": false,
         "hasRar": true,
-        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/the-movie-industry-of-the-future.pdf"
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/the-movie-industry-of-the-future.pdf",
+        "isFree": false,
+        "telegramRecap": null
     },
         {
         "dateAdded": "2026-06-25",
