@@ -5266,7 +5266,7 @@ const lessonsCatalog = [
         "hasRar": true,
         "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/the-movie-industry-of-the-future.pdf"
     },
-    {
+        {
         "dateAdded": "2026-06-25",
         "title": "Affectations",
         "topics": [
@@ -5279,8 +5279,8 @@ const lessonsCatalog = [
         "mediaType": "Video & Audio",
         "mediaIcon": "▶️🎵",
         "categoryIcon": "🎓",
-        "level": "b1",
-        "levelLabel": "B1",
+        "level": "b1-b2",
+        "levelLabel": "B1-B2",
         "duration": "90 min",
         "visualSource": "images/b1_affectation.JPG",
         "keywords": "affectation vocal fry creaky voice name-dropping intellectual posturing mirroring social behavior sincerity speech habits Larry David comedy gender youth professional b1",
@@ -5290,7 +5290,7 @@ const lessonsCatalog = [
             "Analyze the phenomenon of vocal fry through video comprehension and linguistic context;",
             "Evaluate personal attitudes toward speech habits and performative behaviors in social interactions."
         ],
-        "description": "In this lesson, students begin by watching a comedy clip featuring Larry David to introduce the concept of affectation, specifically focusing on vocal fry and the annoyance it can cause. They then watch an educational video to understand the scientific definition of vocal fry (creaky voice), its association with youth and gender, and how it is perceived in professional settings.\n\nStudents expand their vocabulary by matching specific types of affectation — such as name-dropping, intellectual posturing, and mirroring — to their definitions, before listening to four speakers describe their own experiences with these behaviors.\n\nThe lesson culminates in a discussion where students reflect on which affectations they find most irritating, whether they are guilty of any themselves, and what matters more in communication: the content of words or the manner of delivery.",
+        "description": "Page 1: Visual Analysis & Social Motivations\nThe lesson opens with a group of images showing people wearing specific clothing or behaving in distinct ways. Students describe what they see and guess why these particular images have been grouped together, leading to a discussion about how and why people dress or act to stand out, seek attention, or project a certain image.\n\nPage 2: Comedy Sketch, Vocal Fry & Affectation Listening\nThe core of the lesson begins with a comedy sketch featuring Larry David ordering coffee. Students watch the clip and answer targeted comprehension questions about the barista’s speech habits, Larry’s annoyance, and his reaction to being called a \"total dick.\" This transitions into an educational video explaining \"vocal fry,\" where students answer multiple-choice questions about what happens to the vocal folds, which demographic drives this language change, and how it is perceived in professional offices. After discussing whether people judge others by how they sound versus what they say, students review the formal definition of \"affectation.\" They complete a matching task linking nine specific forms (e.g., Name-Dropping, Intellectual Posturing, Mirroring, Over-Sharing) to their explanations. Finally, they listen to an audio track featuring four speakers (Reese, Adrian, Jordan, and Sidney), matching each speaker to the affectations they discuss, analyzing why these behaviors irritate them, and reflecting on which habits they might be guilty of themselves.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nVisual Analysis: Why do you think the people in the opening images are dressed or acting this way? What are they trying to communicate?\nSpeech vs. Content: What matters more to you: the words someone uses or the way they sound? Do you think people judge others unfairly based on their voice?\nWorkplace Perception: How do people generally perceive habits like vocal fry in professional offices? Is it okay to tell someone their voice is annoying?\nPersonal Reflection: Which of the nine affectations do you find most irritating? Are you guilty of any of them yourself?\n🧠 Target Lexicon & Vocabulary Focus\nThe 9 Affectations: Name-Dropping (mentioning famous people to look successful), Fishing for Compliments (saying negative things to get praise), Intellectual Posturing (using difficult words to seem smart), Mirroring (copying movements to build rapport), Grooming Excellence (perfect style to show importance), Altering Appearance (making big changes for attention), Altruism (doing kind things publicly to look great), Expressive Body Language (strong movements to control attention), Over-Sharing (telling private stories too soon).\nVocal Fry Terms: Vocal folds, language change, unfavorable perception, youth, professionals.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Video Task 1: A comedy sketch featuring Larry David, used to introduce vocal fry and spark debate on social annoyance and customer service interactions.\nPage 2 Video Task 2: An educational video explaining the mechanics and social perception of vocal fry, paired with multiple-choice comprehension questions.\nPage 2 Audio Task: A listening exercise featuring four speakers (Reese, Adrian, Jordan, Sidney) describing their experiences with affectations, requiring students to match speakers to specific behaviors and identify their personal pet peeves.\n⚠️ Critical Thinking Extension Work\nBehavioral Self-Audit: Students evaluate the nine affectations to identify which ones they might unconsciously use in professional or social settings, discussing how to communicate more authentically.\nGenerational Language Debate: Analyzing the video’s claim that youth are at the forefront of language change, and debating whether older generations unfairly criticize new speech patterns like vocal fry.",
         "mediaLabel": "The video links:",
         "links": [
             {
@@ -5305,7 +5305,9 @@ const lessonsCatalog = [
         "hasPdf": true,
         "hasAudio": true,
         "hasRar": true,
-        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/affectations.pdf"
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/affectations.pdf",
+        "isFree": false,
+        "telegramRecap": null
     },
         {
         "dateAdded": "2026-06-24",
