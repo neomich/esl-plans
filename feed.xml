@@ -6,7 +6,14 @@
     <atom:link href="https://esl-plans.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>New ESL lesson plans and articles for teachers of adult learners. One teacher, 100+ plans, A2-C1.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:13:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:08:29 GMT</lastBuildDate>
+    <item>
+        <title>Dictionary Of Obscure Sorrows</title>
+        <link>https://esl-plans.com/lessons/dictionary-of-obscure-sorrows</link>
+        <guid isPermaLink="true">https://esl-plans.com/lessons/dictionary-of-obscure-sorrows</guid>
+        <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        <description>Page 1: Unnamed Emotions &amp; Vsauce Video The lesson opens by presenting four specific emotional scenarios: feeling sad that a great moment will soon become a memory, experiencing something wonderful but feeling it is incomplete without a specific friend, realizing a memory has been &quot;used up&quot; and lost its magic, and fear</description>
+    </item>
     <item>
         <title>International Cuisine: Sushi</title>
         <link>https://esl-plans.com/lessons/international-cuisine-sushi</link>
@@ -349,13 +356,6 @@
         <guid isPermaLink="true">https://esl-plans.com/lessons/ozempic-miracle-or-menace</guid>
         <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
         <description>What is &apos;food noise&apos;? A podcast, how weight-loss drugs work and playful idioms about body shape. B1-B2 adult lesson, 60-90 min.</description>
-    </item>
-    <item>
-        <title>Compliments</title>
-        <link>https://esl-plans.com/lessons/compliments</link>
-        <guid isPermaLink="true">https://esl-plans.com/lessons/compliments</guid>
-        <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-        <description>Give five compliments a day: sincere praise versus flattery, real-life challenges and phrases for better relationships. B1-B2, 60-90 min.</description>
     </item>
 </channel>
 </rss>
