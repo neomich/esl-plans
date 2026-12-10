@@ -6,6 +6,47 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-10",
+        "title": "Dictionary Of Obscure Sorrows",
+        "topics": [
+            "society",
+            "psychology",
+            "grammar"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b2-c1",
+        "levelLabel": "B2-C1",
+        "duration": "60-90 min",
+        "visualSource": "images/b2_dictionary.jpg",
+        "keywords": "dictionary of obscure sorrows society psychology grammar b2-c1",
+        "objectives": [
+            "identify and articulate complex, unnamed emotions by analyzing specific psychological scenario",
+            "review advanced vocabulary and discuss the concepts presented in John Koenig’s The Dictionary of Obscure Sorrows",
+            "practice listening comprehension to extract the meaning, origin, and usage examples of newly coined words, culminating in a creative word-formation task"
+        ],
+        "description": "Page 1: Unnamed Emotions & Vsauce Video\nThe lesson opens by presenting four specific emotional scenarios: feeling sad that a great moment will soon become a memory, experiencing something wonderful but feeling it is incomplete without a specific friend, realizing a memory has been \"used up\" and lost its magic, and fearing that labeling a mystery will ruin its appeal. Students brainstorm single words to describe these feelings, then watch a Vsauce video to reveal the actual coined terms. Following the video, students read an excerpt about John Koenig’s book The Dictionary of Obscure Sorrows. They review target vocabulary from the introduction (solitary, mull over, drained of, perpetual, put a handle on, inadvertently) and discuss how these concepts apply to their own daily experiences.\n\nPage 2: Eight Obscure Words & Creative Submission\nStudents review eight specific coined words from the book (Anemoia, Kenopsia, Zenosyne, Sonder, Jouska, Lutalica, Liberosis, Aftersome) alongside their definitions. They answer targeted discussion questions for each concept, such as whether they experience Zenosyne (time moving faster with age) or Sonder (realizing strangers have complex lives). Next, students examine pictures of three speakers and predict the meanings of their invented words (maworria, mellirk, glintch). They then listen to an audio track to verify the meaning, linguistic origin, and real-life examples for each word. The lesson concludes with a creative task where students invent their own word for an unnamed feeling, define its origin, and provide 2-3 usage examples (easily assignable as a homework submission).\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nPersonal Connection: Have you ever felt Anemoia (nostalgia for a time you’ve never known) after reading a book or watching a movie?\nTime Perception: Do you often experience Zenosyne? Do you think time actually passes faster as we get older, or is it just an illusion?\nStranger Complexity: Do you experience Sonder in public places like trains or cafes? Why do we tend to forget that strangers have complex lives?\nLetting Go: Do you feel Liberosis on weekends? Is it easy for you to loosen your grip on life, or are you a micromanager?\n🧠 Target Lexicon & Vocabulary Focus\nIntroductory Vocabulary: Solitary, mull over, drained of, perpetual, put a a handle on, inadvertently.\nThe 8 Obscure Words: Anemoia (nostalgia for a time never known), Kenopsia (eerie emptiness of a usually crowded place), Zenosyne (time moving faster with age), Sonder (realization of strangers' complex lives), Jouska (compulsively replayed hypothetical conversations), Lutalica (identity that defies labels), Liberosis (desire to care less), Aftersome (astonishment at how different life looks vs. past expectations).\n🎧 Multimedia & Authentic Materials Included\nPage 1 Video Task: A targeted viewing exercise featuring a Vsauce video that reveals the specific coined terms matching the four opening emotional scenarios.\nPage 2 Audio Task: A listening comprehension exercise featuring three speakers explaining their own invented words (maworria, mellirk, glintch), requiring students to take notes on the word's origin, meaning, and situational examples.\n⚠️ Critical Thinking Extension Work\nHomework Application: Students draft a formal \"submission\" for The Dictionary of Obscure Sorrows website, inventing a word for a feeling that lacks a name, detailing its etymological origin, and providing clear contextual examples.\nConcept Evaluation: Students debate whether giving a name to an obscure emotion (like Jouska or Lutalica) helps people process it better, or if it unnecessarily complicates human experience.",
+        "telegramRecap": "Do you feel Kenopsia? Explore the Dictionary of Obscure Sorrows, practice listening for word origins, and submit your own invented emotion.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=axILrr1GgMs"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/dictionary-of-obscure-sorrows.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-08",
         "title": "International Cuisine: Sushi",
         "topics": [
