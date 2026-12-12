@@ -6,6 +6,51 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-12",
+        "title": "Contagious Behaviors: Yawning",
+        "topics": [
+            "psychology",
+            "society",
+            "work"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b2-c1",
+        "levelLabel": "B2-C1",
+        "duration": "60-90 min",
+        "visualSource": "images/b2_yawning.jpg",
+        "keywords": "contagious behaviors: yawning psychology society work b2-c1",
+        "objectives": [
+            "evaluate common myths and scientific facts about yawning through a targeted podcast listening task",
+            "analyze the biological and social mechanisms behind contagious yawning using a dedicated video comprehension exercise",
+            "examine how toxic workplace behaviors spread and discuss practical strategies for maintaining a positive office culture"
+        ],
+        "description": "Page 1: Yawning Myths & Podcast Verification\nThe lesson opens with 12 statements about yawning (e.g., it cools down an overheated brain, removes carbon dioxide, indicates boredom, or is a sign of rudeness). Students agree or disagree with each statement based on their general knowledge, logic, or intuition. They then listen to a podcast to verify their answers, separating scientific fact from common misconceptions about this universal human behavior.\n\nPage 2: Contagious Yawning Video & Emotional Contagion\nStudents match target vocabulary from the upcoming video (e.g., vigilance, preserve, threat) to their definitions. They watch a video explaining why yawning is contagious and answer 8 multiple-choice questions covering details like which body part yawning cools, which animal was shown in reaction experiments, and which social group catches yawns most easily. Afterward, they discuss the questions about their own yawning experiences. The page concludes by reading about three other contagious behaviors - laughter, crying, and stress - and discussing follow-up questions, exploring how emotional contagion affects daily life.\n\nPage 3: Toxic Workplace Behaviors & Management\nThe focus shifts to professional environments. Students analyze four images displaying toxic office behaviors and share their own workplace experiences. They then watch a CBS News video titled \"Bad Behavior in the Office Is Contagious\" to discover how negative habits spread among colleagues. Students answer 5 comprehension questions about a Harvard Business Review study, the impact of managerial sarcasm, and the importance of addressing bad behavior early. The lesson wraps up with a discussion on practical ways teams can build a positive work culture and stop negativity from spreading.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nYawning Experiences: Have you ever caught someone’s yawn without realizing it? What does that tell you about how closely we observe others?\nEmotional Contagion: Can you remember a time when you caught someone’s laughter and couldn’t stop? Have you ever felt stressed simply because a coworker was visibly stressed?\nWorkplace Habits: Besides gossiping or procrastinating, what other bad habits spread quickly around an office? How do you handle picking up a coworker's bad habit?\nBuilding Culture: What practical steps can a team take to build a positive work culture where good habits catch on instead of bad ones?\n🧠 Target Lexicon & Vocabulary Focus\nYawning & Biology Terms: Vigilance, preserve, threat, emotional contagion, overheated brain, suppress, willpower.\nWorkplace Behavior Terms: Toxic office behaviors, sarcasm, procrastination, negativity, positive work culture, lead by example.\n🎧 Multimedia & Authentic Materials Included\nPage 1 Audio Task: A targeted podcast listening exercise where students verify their true/false predictions on 12 common statements about yawning.\nPage 2 Video Task: An educational video (\"Why is yawning contagious?\") paired with a vocabulary matching task and an 8-question multiple-choice comprehension check (covering topics like brain cooling, focus, and psychopaths' reactions).\nPage 3 Video Task: A CBS News report (\"Bad Behavior in the Office Is Contagious\") accompanied by 5 comprehension questions based on a Harvard Business Review study about workplace dynamics.\n⚠️ Critical Thinking Extension Work\nBehavioral Analysis: Students evaluate the three non-yawning contagious behaviors (laughter, crying, stress) and map out how these emotional responses serve as social signals within a group.\nManagement Strategy: Students role-play or draft a brief action plan for a manager who needs to address a team member's spreading negativity without creating further tension, applying the \"address it early\" principle from the video.",
+        "telegramRecap": "Why do we yawn when others do? Match video vocab, answer 8 MCQs, and explore how stress and bad habits become contagious in the office.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=6Tri0BmrHHU"
+            },
+            {
+                "label": "Link 2",
+                "url": "https://www.youtube.com/watch?v=g5qjbhVAAls"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/contagious-behaviors-yawning.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-10",
         "title": "Dictionary Of Obscure Sorrows",
         "topics": [
