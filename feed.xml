@@ -6,7 +6,14 @@
     <atom:link href="https://esl-plans.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>New ESL lesson plans and articles for teachers of adult learners. One teacher, 100+ plans, A2-C1.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:54:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:46:57 GMT</lastBuildDate>
+    <item>
+        <title>ESL Christmas Lesson Plan</title>
+        <link>https://esl-plans.com/lessons/esl-christmas-lesson-plan</link>
+        <guid isPermaLink="true">https://esl-plans.com/lessons/esl-christmas-lesson-plan</guid>
+        <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        <description>Page 1: Controversial Holiday Statements The lesson opens with six provocative statements about Christmas traditions (e.g., regifting is smart, adults should skip presents, lying to family to get a quiet holiday is acceptable). Students debate whether they agree or disagree, boosting speaking fluency and serving as a d</description>
+    </item>
     <item>
         <title>Contagious Behaviors: Yawning</title>
         <link>https://esl-plans.com/lessons/contagious-behaviors-yawning</link>
@@ -349,13 +356,6 @@
         <guid isPermaLink="true">https://esl-plans.com/lessons/derren-brown-the-language-barrier</guid>
         <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
         <description>Can you guess a drawing in a language you don&apos;t speak? Body language, suggestibility and the 7-38-55 rule. B1-C1 lesson, 90 min, free.</description>
-    </item>
-    <item>
-        <title>Creator Economy: OnlyFans</title>
-        <link>https://esl-plans.com/lessons/creator-economy-onlyfans</link>
-        <guid isPermaLink="true">https://esl-plans.com/lessons/creator-economy-onlyfans</guid>
-        <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-        <description>How creators actually earn: industry vocabulary, an OnlyFans success story and the platform&apos;s hidden risks. B2-C1 business English, 60-90 min.</description>
     </item>
 </channel>
 </rss>
