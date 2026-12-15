@@ -6,6 +6,50 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-15",
+        "title": "ESL Christmas Lesson Plan",
+        "topics": [
+            "society",
+            "art",
+            "media"
+        ],
+        "isFree": true,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b1",
+        "levelLabel": "B1",
+        "duration": "90-120 min",
+        "visualSource": "images/b1_xmas.jpg",
+        "keywords": "esl christmas lesson plan society art media b1",
+        "objectives": [
+            "evaluate controversial holiday opinions and family dynamics through structured debate",
+            "sequence narrative events from a comedy video and apply the practical \"5-Gift Rule\" to real-life scenarios via a targeted listening task",
+            "deduce the plot of a scrambled mystery story and analyze the idiomatic vocabulary and themes of a classic Christmas song"
+        ],
+        "description": "Page 1: Controversial Holiday Statements\nThe lesson opens with six provocative statements about Christmas traditions (e.g., regifting is smart, adults should skip presents, lying to family to get a quiet holiday is acceptable). Students debate whether they agree or disagree, boosting speaking fluency and serving as a direct hook into the complexities of family holiday dynamics.\n\nPage 2: Family Comedy Video & Sequencing\nStudents watch a short comedy clip about a family trying to get together for the holidays. They arrange eight specific story events (e.g., waking up scared, pulling the car over, struggling to connect through an operator) in chronological order. This is followed by discussion questions about parental guilt trips, fake emergencies, and holiday travel excuses. Students then read real YouTube comments on the video and debate the dad's tactics.\n\nPage 3: The 5-Gift Rule & Audio Task\nStudents review the \"5-Gift Rule\" framework (Want, Need, To Wear, To Read, To Do), complete with text explanations and picture examples designed to prevent holiday clutter. After discussing their own gifting strategies, they listen to four speakers (Roman, Barb, Russ, Marina). Their task is to identify the gift recipient, the specific item purchased, and which of the five rules the speaker followed, leading to a follow-up discussion on practical gift-giving.\n\nPage 4: Mystery Story Sequencing\nWithout media, students receive a scrambled six-part narrative about a cabin trip, an ex-partner, and a specific brooch. Using target deduction phrases (e.g., \"has to come after,\" \"makes the most sense after\"), they order the events chronologically, match them to descriptions, and guess the underlying mystery story. They then watch the official music video for \"Last Christmas\" to reveal the famous love story behind the clues.\n\nPage 5: Lyric Analysis & Holiday Romance\nStudents read the lyrics to \"Last Christmas,\" matching highlighted idiomatic phrases (e.g., \"shoulder to cry on,\" \"once bitten, twice shy,\" \"soul of ice\") to their definitions. The lesson wraps up with a discussion on holiday rebounds, the ethics of staying friends with an ex, and why sad songs with upbeat music dominate Christmas playlists.\n\n📄 Inside This Lesson Pack\nThere’s intentionally more material here than you can squeeze into a single 60-minute session - because you should get to decide how to run your class:\nTwo-Part Holiday Special: Run Pages 1–3 in Session 1 (Family & Gifting) and Pages 4–5 in Session 2 (Love & Nostalgia).\nSingle High-Energy Lesson: Cherry-pick the 2–3 modules that best fit your student’s personality and level.\nFlipped Classroom / Homework: Assign the video sequencing (Page 2) or speaker listening (Page 3) as homework, and spend live class time purely on debate.\n💬 Core Discussion Prompts & Speaking Activities\nParental Tactics: Was the dad’s fake divorce a smart trick to get his kids to visit, or did he go too far?\nGifting Strategy: Which of the 5-Gift Rule categories is the hardest to shop for, and why?\nCabin Drama: Is staying friends with an ex and bringing a new partner to a shared cabin mature, or a terrible idea?\nHoliday Rebounds: Is starting a new relationship just to avoid being alone at Christmas fair, or just using someone as a \"shoulder to cry on\"?\n🧠 Target Lexicon & Vocabulary Focus\nHoliday Debates: Regifting, expensive shopping marathon, family obligations, quiet holiday.\n5-Gift Categories: Want, Need, To Wear, To Read, To Do, meaningful, budget-friendly, clutter.\nSong Idioms: Shoulder to cry on, once bitten twice shy, soul of ice, tore him apart, catch my eye.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Video Task: A short family comedy clip requiring students to sequence 8 chronological events and evaluate real YouTube comments.\nPage 3 Audio Task: A listening exercise featuring four speakers (Roman, Barb, Russ, Marina) detailing their gift purchases, mapped to the 5-Gift Rule.\nPage 4/5 Video Task: The official music video for \"Last Christmas,\" used to reveal the mystery story and support lyric analysis.\n⚠️ Critical Thinking Extension Work\nDeductive Reasoning: Students actively use target sequencing phrases to logically reconstruct the scrambled cabin narrative before the video reveal.\nCultural Analysis: Debating why sad songs with happy, upbeat music (like \"Last Christmas\") consistently become the biggest, most enduring Christmas hits.",
+        "telegramRecap": "From fake emergencies to holiday gifts. Watch a comedy, listen to 4 speakers apply the 5-Gift Rule, and decode a classic song.",
+        "pdfUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/materials/b1_xmas.pdf",
+        "audioUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/audio/b1_xmas_4_speakers.mp3",
+        "rarUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/zips/b1_xmas.rar",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=1VIt5b0iACQ"
+            },
+            {
+                "label": "Link 2",
+                "url": "https://www.youtube.com/watch?v=E8gmARGvPlI"
+            }
+        ]
+    },
+
+
+
+    {
         "dateAdded": "2026-12-12",
         "title": "Contagious Behaviors: Yawning",
         "topics": [
