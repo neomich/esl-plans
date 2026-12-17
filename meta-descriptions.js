@@ -20,6 +20,26 @@
 
 const lessonDescriptions = {
 
+    "Overrated Vs Underrated Jobs": "Is that job really worth the hype? Match 18 careers and everyday items, then debate which jobs are overrated. A2-B1 adult lesson, 60-90 min.",
+
+    "ESL Christmas Lesson Plan": "Regifting, skipping presents and family dinner: debate Christmas opinions, sequence a holiday comedy and try the 5-Gift Rule. B1, 90-120 min, free.",
+
+    "Contagious Behaviors: Yawning": "Is yawning really contagious? Test 12 myths against a podcast, then look at how bad moods and toxic habits spread through an office. B2-C1, 60-90 min.",
+
+    "Dictionary Of Obscure Sorrows": "Name the feelings English never gave you: four unnamed emotions, a Vsauce video and John Koenig's coined words. B2-C1 adult lesson, 60-90 min.",
+
+    "International Cuisine: Sushi": "From pizza to pho: rank 12 world dishes with comparatives, trace sushi's history and learn eating etiquette from a chef. A2-B1, 60-90 min.",
+
+    "Feeling stuck? Unfuck Your Life!": "Bored, broke or burnt out? Match nine stuck-in-life scenarios, read a real Reddit post and work through practical ways out. B1-B2 adult lesson, 90 min.",
+
+    "Physical vs Digital Hoarding": "From the Collyer brothers to thousands of unread photos: a true hoarding story, eight digital clutter stats and a phone detox. A2-B1, 60-90 min, free.",
+
+    "Ask vs Guess Culture": "Asker, Guesser or Switcher? Take a 12-question communication test, learn 19 boundary phrases and see why hints fail at work. B2 adult lesson, 60-90 min.",
+
+    "Petty Crimes & System Loopholes": "Red lights, office supplies and self-checkout forgetfulness: rate 10 petty crimes, match them to statistics and debate loopholes. B1-B2, 60-90 min.",
+
+    "Urban Legends": "Is the Elevator Game real? Test the 27 Club, Area 51 and other urban legends against a podcast, then write an original one. B1 adult lesson, 60-90 min.",
+
     "Causes of Miscommunication": "A canteen text that goes wrong, then 10 causes of miscommunication and 7 real video clips. Spelling rules for the mis- prefix. B2, 60-90 min.",
 
     "I Love my Car": "Do you name your car? Emotional attachment stats, a heartbreak story and a guide to inspecting a used car. Everyday car vocabulary. B1-B2, 60-90 min.",

@@ -33,6 +33,17 @@ try {
     console.log('⚠️ conversation-questions.js not found — skipping question pages');
 }
 
+// Natural phrasing for "ESL conversation questions about X" links, shared by
+// the topic hubs and by each lesson page's link to its question page.
+const topicQuestionPhrases = {
+    psychology: 'psychology', society: 'society', technology: 'technology',
+    work: 'work and careers', business: 'business', life: 'life and relationships',
+    travel: 'travel', media: 'media and fame', art: 'art and culture',
+    grammar: 'grammar', food: 'food and drink'
+};
+const questionPageByTopic = {};
+conversationQuestions.forEach(q => { questionPageByTopic[q.topic] = q; });
+
 if (!fs.existsSync('lessons')) fs.mkdirSync('lessons');
 
 function slugify(str) {
@@ -610,6 +621,18 @@ lessons.forEach(lesson => {
     // Build topics tags
     const topicTags = (lesson.topics || []).map(t => topicLabels[t] || t).join(' · ');
 
+    // Link to the free conversation-questions page for this lesson's topic.
+    // Prefer the lesson's category when it is one of its topics (Business
+    // English lessons point at business questions), otherwise the first topic
+    // that has a question page. No page, no link.
+    const lessonTopics = lesson.topics || [];
+    const questionTopic = (lessonTopics.includes(lesson.category) ? lesson.category : null)
+        || lessonTopics.find(t => questionPageByTopic[t])
+        || null;
+    const questionPage = questionTopic ? questionPageByTopic[questionTopic] : null;
+    const questionLinkHtml = questionPage ? `
+        <p style="margin:-10px 0 24px;font-size:14px;color:#6b6b6b;">Just want the questions? <a href="${SITE}/questions/${questionPage.slug}" style="color:#a9440c;font-weight:600;text-decoration:underline;">See the free ESL conversation questions about ${topicQuestionPhrases[questionTopic] || (topicLabels[questionTopic] || questionTopic).toLowerCase()}</a>.</p>` : '';
+
     // Artwork + contents list. Both are derived from data that already exists,
     // and both disappear cleanly if the data is not there.
     const cover = resolvedCover;
@@ -686,7 +709,7 @@ lessons.forEach(lesson => {
     <meta name="twitter:title" content="${escapeAttr(lesson.title)} — ESL Lesson Plan for Adults">
     <meta name="twitter:description" content="${descMeta}">
     <meta name="twitter:image" content="${ogImage}">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"${jsonSafe(lesson.title)}","description":"${jsonSafe(descPlain)}","provider":${ORG_SCHEMA},"author":${AUTHOR_SCHEMA},"educationalLevel":"${jsonSafe(lesson.levelLabel)}","inLanguage":"en","isAccessibleForFree":${lesson.isFree ? 'true' : 'false'},"url":"${lessonUrl(slug)}","image":"${ogImage}"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"${jsonSafe(lesson.title)}","description":"${jsonSafe(descPlain)}","provider":${ORG_SCHEMA},"author":${AUTHOR_SCHEMA},"educationalLevel":"${jsonSafe(lesson.levelLabel)}","inLanguage":"en","isAccessibleForFree":true,"url":"${lessonUrl(slug)}","image":"${ogImage}"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What level is the ${jsonSafe(lesson.title)} ESL lesson plan?","acceptedAnswer":{"@type":"Answer","text":"The ${jsonSafe(lesson.title)} lesson plan is designed for ${jsonSafe(lesson.levelLabel)} level adult learners. It takes approximately ${jsonSafe(lesson.duration)} to complete."}},{"@type":"Question","name":"What materials are included in the ${jsonSafe(lesson.title)} lesson?","acceptedAnswer":{"@type":"Answer","text":"The ${jsonSafe(lesson.title)} lesson includes ${jsonSafe(materialsText)}."}},{"@type":"Question","name":"Is the ${jsonSafe(lesson.title)} lesson plan suitable for online ESL tutors?","acceptedAnswer":{"@type":"Answer","text":"Yes, the ${jsonSafe(lesson.title)} lesson is specifically designed for online ESL tutors working with adult learners at ${jsonSafe(lesson.levelLabel)} level. It is zero-prep and conversation-driven, covering the topic of ${jsonSafe(topicTags)}."}}]}</script>
     ${breadcrumbSchema}
     <style>
@@ -757,6 +780,7 @@ lessons.forEach(lesson => {
         <p class="byline">By <a href="${SITE}/about/">${AUTHOR_NAME}</a> &middot; ${formatLongDate(lesson.dateAdded) || 'ESL-plans'} &middot; taught to real adult students before it was published</p>
 
         ${topicTags ? `<div class="topics">${(lesson.topics||[]).map(t => `<a href="${topicUrl(t)}" class="topic-tag">${topicLabels[t]||t}</a>`).join('')}</div>` : ''}
+        ${questionLinkHtml}
 
         <table style="width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:13px;background:white;border-radius:12px;overflow:hidden;border:1px solid #eee;">
             <thead>
@@ -1346,7 +1370,7 @@ const levelProse = {
             <h2>What a B2 ESL lesson plan has to do</h2>
             <p>B2 is the level where students stop needing the language and start needing a reason to use it. They can already explain their job, tell a story and disagree politely. What they cannot always do is hold a position under pressure, notice register, or say the same thing three different ways. So every B2 plan here is built around one argument or one decision, not a vocabulary list.</p>
             <h2>B2 ESL conversation questions</h2>
-            <p>Conversation is the engine. The questions move from concrete to uncomfortable: first what happened, then what you think, then what you would defend in front of someone who disagrees. If you only want the questions, the <a href="${SITE}/questions/">free conversation-question sets</a> cover psychology, work, travel, food, technology, society, relationships and media.</p>
+            <p>Conversation is the engine. The questions move from concrete to uncomfortable: first what happened, then what you think, then what you would defend in front of someone who disagrees. If you only want the questions, the <a href="${SITE}/questions/">free conversation-question sets</a> cover psychology, work, travel, food, technology, society, relationships, art, business, grammar and media.</p>
             <h2>B2 speaking lesson plans for online tutors</h2>
             <p>These are made for one-to-one online teaching: a screen-shareable PDF, links that open in a browser, nothing to print. A typical B2 lesson runs 60-90 minutes — warm-up, core task, feedback you can actually get through. Teaching in 45-minute blocks? Split the plan at the second page; each half still works on its own.</p>
             <h2>What B2 students usually still get wrong</h2>
@@ -1385,7 +1409,7 @@ Object.keys(topicLabels).forEach(topicCode => {
     const crumb = `<nav class="crumb" aria-label="Breadcrumb"><a href="${SITE}/">Home</a> &rsaquo; <span>${topicLabels[topicCode]} lesson plans</span></nav>`;
     const qPage = conversationQuestions.find(q => q.topic === topicCode);
     const topicCross = qPage
-        ? `${levelCrossLinks}<div class="cross"><strong>Just want the questions?</strong><a href="${SITE}/questions/${qPage.slug}">ESL conversation questions about ${topicLabels[topicCode].toLowerCase()}</a></div>`
+        ? `${levelCrossLinks}<div class="cross"><strong>Just want the questions?</strong><a href="${SITE}/questions/${qPage.slug}">ESL conversation questions about ${topicQuestionPhrases[topicCode] || topicLabels[topicCode].toLowerCase()}</a></div>`
         : levelCrossLinks;
     fs.writeFileSync(`topics/${topicCode}.html`, renderArchivePage(heading, description, matching, url, topicCross, crumb), 'utf8');
     topicArchiveUrls.push(url);
@@ -1529,7 +1553,7 @@ function renderQuestionPage(q) {
         ${picksHtml}
         <div class="more">
             <strong>More conversation questions:</strong><br>
-            ${others.map(o => `<a href="${questionUrl(o.slug)}">${topicLabels[o.topic] || o.topic}</a>`).join('')}
+            ${others.map(o => `<a href="${questionUrl(o.slug)}">${topicLabels[o.topic] || o.topic}</a>`).join('\n            ')}
             <a href="${ALL_LESSONS_URL}">All lesson plans</a>
         </div>
         <a class="back" href="${SITE}/">&larr; Back to ESL-plans.com</a>
@@ -1561,17 +1585,17 @@ if (conversationQuestions.length) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Free ESL Conversation Questions for Adults | ESL-plans.com</title>
-    <meta name="description" content="Free ESL conversation questions for adult learners, grouped by topic: psychology, work, travel, food, technology, society, relationships and media. No signup.">
+    <meta name="description" content="ESL conversation questions for adults on 11 topics: psychology, work, travel, food, technology, society, life, art, business, grammar and media. No signup.">
     <link rel="canonical" href="${SITE}/questions/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="${SITE}/questions/">
     <meta property="og:title" content="Free ESL Conversation Questions for Adults">
-    <meta property="og:description" content="Free ESL conversation questions for adult learners, grouped by topic: psychology, work, travel, food, technology, society, relationships and media. No signup.">
+    <meta property="og:description" content="ESL conversation questions for adults on 11 topics: psychology, work, travel, food, technology, society, life, art, business, grammar and media. No signup.">
     <meta property="og:image" content="${SITE}/images/og-image.jpg">
     <meta property="og:site_name" content="ESL-plans.com">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Free ESL Conversation Questions for Adults">
-    <meta name="twitter:description" content="Free ESL conversation questions for adult learners, grouped by topic: psychology, work, travel, food, technology, society, relationships and media. No signup.">
+    <meta name="twitter:description" content="ESL conversation questions for adults on 11 topics: psychology, work, travel, food, technology, society, life, art, business, grammar and media. No signup.">
     <meta name="twitter:image" content="${SITE}/images/og-image.jpg">
     <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free ESL Conversation Questions for Adults', url: `${SITE}/questions/`, isPartOf: { '@type': 'WebSite', name: 'ESL-plans.com', url: `${SITE}/` } })}</script>
     <style>
