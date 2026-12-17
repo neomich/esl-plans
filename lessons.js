@@ -6,6 +6,48 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-17",
+        "title": "Overrated Vs Underrated Jobs",
+        "topics": [
+            "society",
+            "work",
+            "technology",
+            "business"
+        ],
+        "isFree": false,
+        "category": "business",
+        "categoryLabel": "Business English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "💼",
+        "level": "a2-b1",
+        "levelLabel": "A2-B1",
+        "duration": "60-90 min",
+        "visualSource": "images/a2_the_most_underrated_jobs.jpg",
+        "keywords": "overrated vs underrated jobs society work technology business a2-b1",
+        "objectives": [
+            "define and apply the concepts of \"overrated\" and \"underrated\" to everyday items and professional careers",
+            "match visual prompts to job descriptions to evaluate societal perceptions of work, glamour, and stability",
+            "practice listening comprehension with tiered audio tasks (A2 or B1) and analyze a short animation about the future of work and automation"
+        ],
+        "description": "Page 1: Defining Overrated vs. Underrated\nThe lesson opens by clearly defining \"overrated\" (much worse, less useful, or less special than people think) and \"underrated\" (much better, more useful, or more important than people think). Students examine pictures of everyday items and trends (e.g., sport water bottles, trendy superfood lattes, e-books, celebrity perfumes, designer sunglasses) to discuss and categorize these items based on their actual value versus their perceived hype. This establishes a clear, relatable foundation for the terminology before applying it to the workplace.\n\nPage 2: Job Matching & Societal Expectations\nStudents complete a matching task linking pictures of 18 different professions (e.g., Video Game Developer, Translator, Stockbroker, Industrial Hygienist, Crop Scientist, Fashion Model, Librarian) to specific descriptions explaining why each is either overrated or underrated. This is followed by targeted discussion questions about whether society unfairly chases high-paying or glamorous careers over jobs that offer peace of mind, and what major factors historically influenced the students' own early \"dream job\" choices.\n\nPage 3: Tiered Listening & The Last Job Animation\nThe focus shifts to real-world job experiences. Teachers select either an A2 or B1 level audio track where three speakers (Georgia the Physical Therapist, Isabel the Wedding Photographer, and Estella the Interior Designer) discuss the overrated and underrated aspects of their specific roles. A visual pictionary on the page supports vocabulary comprehension during the listening task. The lesson concludes with a short animation, The Last Job on Earth. Students analyze two quotes about automation from computer scientist Moshe Vardi and economist Andy Haldane, answer a central question about the future of work, and read real YouTube comments to debate whether the final human job will be creative or something else entirely.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nSocietal Values: Do you agree that society usually chases high-paying or glamorous careers over jobs that offer peace of mind and stability?\nPersonal Reflection: Looking back at your school days, what major factors influenced what you thought was a \"dream job\"?\nAutomation Debate: Do we overrate or underrate the automation technology that may replace our jobs in the future? What would be the very last job on Earth?\n🧠 Target Lexicon & Vocabulary Focus\nJob Evaluation Terms: Overrated, underrated, unstable income, exhausting, high stress, burnout, peace of mind, glamour.\nAutomation & Future Terms: Automation, contractor, renovation, replace, creative, predictable, repetitive.\n🎧 Multimedia & Authentic Materials Included\nPage 3 Tiered Audio Task: Teachers can choose between an A2 or B1 level listening track featuring three speakers (Georgia, Isabel, Estella) discussing the hidden realities of their jobs, supported by a visual pictionary for vocabulary scaffolding.\nPage 3 Video Task: The short animation The Last Job on Earth, paired with an analysis of two expert quotes on automation and a review of real YouTube comments predicting the future of human labor.\n⚠️ Critical Thinking Extension Work\nQuote Analysis: Students evaluate the contrasting predictions of Moshe Vardi (50% of jobs gone in 30 years) and Andy Haldane (machines undertaking unthinkable tasks) to form their own stance on technological disruption.\nComment Debate: Students read YouTube predictions (e.g., \"the last job will be artists\" vs. \"AI will just generate the video\") and debate whether human creativity can truly be automated or if it remains the ultimate irreplaceable skill.",
+        "telegramRecap": "Evaluate societal job hype, listen to real career experiences, and debate automation quotes and YouTube comments",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=Yvs7f4UaKLo"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/overrated-vs-underrated-jobs.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-15",
         "title": "ESL Christmas Lesson Plan",
         "topics": [
