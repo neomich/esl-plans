@@ -6,6 +6,49 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-22",
+        "title": "Luigi Mangione Case: Delay, Deny, Depose",
+        "topics": [
+            "psychology",
+            "society",
+            "business",
+            "life",
+            "media"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b2-c1",
+        "levelLabel": "B2-C1",
+        "duration": "90 min",
+        "visualSource": "images/b2_luigi.jpg",
+        "keywords": "luigi mangione case: delay, deny, depose psychology society business life media b2-c1",
+        "objectives": [
+            "analyze real-life corporate and legal double standards to spark a grounded debate on systemic fairness and accountability",
+            "investigate a high-profile 2024 crime case by examining a detective board, matching forensic vocabulary, and listening to an audio case report",
+            "evaluate the ethical boundaries of public sympathy by analyzing a Sky News video report, protest imagery, and diverse social media comments"
+        ],
+        "description": "Page 1: Real-Life Double Standards & Systemic Fairness\nThe lesson opens by examining five pairs of images and captions highlighting stark real-life double standards. Students compare scenarios such as a pharmaceutical company paying a $1 billion fine while executives keep their bonuses versus a homeless man getting months in prison for stealing $50 in groceries. They also look at 2008 bank bailouts versus ordinary families losing their homes, and health insurers denying life-saving claims while CEOs collect tens of millions. This sets the stage for a heated discussion on whether these stories are the result of a few \"bad apples\" or a designed system, and at what point a \"legal business decision\" becomes morally unforgivable.\n\nPage 2: The 2024 NYC Crime Case & The Detective Board\nStudents are introduced to the shocking 2024 New York City crime involving suspect Luigi Mangione. In Task 1, they play detective by examining an evidence board with 9 visual clues, speculating on their connections. In Task 2, they match 10 key forensic and legal terms (e.g., homicide, shell casings, manifesto, playbook, open-and-shut) to their definitions. In Task 3, they listen to a detective’s audio report to check their predictions and take notes on each clue's significance. Students then discover the crucial link to a specific book, reading three extracts from Delay, Deny, Defend that explain insurance company tactics. They connect these extracts to the words written on the suspect's shell casings (\"Delay, Deny, Depose\") and discuss three targeted questions about bureaucratic obstacles, financial bullying, and why frustrated citizens might cheer for a lawbreaker.\n\nPage 3: Sky News Report & Public Reaction\nThe second core media task focuses on public reaction. Before watching a Sky News video featuring street interviews in NYC, students match 8 advanced vocabulary terms (e.g., endorse, cold-blooded, adulation, morally bankrupt) to their definitions. They watch the report and then tackle 8 specific comprehension and discussion questions, each paired with a real comment to provide diverse perspectives. Students also analyze images of \"Free Luigi\" protesters holding signs like \"He's a Hero\" and \"Healthcare is a Human Right,\" debating whether this public support is for a just cause. The lesson concludes by evaluating more YouTube comments to determine where the line is drawn between criticizing a broken healthcare system and celebrating a killing.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nSystemic Fairness: Why do we imprison a hungry person for stealing $50, while executives who cost lives or billions just pay a fine? Is the system designed to work this way?\nThe Insurance Playbook: Have you ever dealt with \"bureaucratic obstacles\" like extra forms or endless delays just to get what you were owed? Is this fair legal defense or financial bullying?\nThe Ethical Line: Where is the exact line between criticizing a broken healthcare system and celebrating a killing? Is it ever justified to cheer for a suspect because of who they targeted?\nProtester Motives: Looking at the \"Free Luigi\" signs, do you think the protesters are advocating for healthcare reform, or are they justifying cold-blooded murder?\n🧠 Target Lexicon & Vocabulary Focus\nDouble Standards & Finance: Bailout, foreclosure, misleading, morally bankrupt, accountability, ethical lines.\nForensic & Legal Terms: Homicide, open-and-shut, get a free pass, shell casings, forensics, manhunt, manifesto, playbook, claim.\nPublic Reaction & Media: Endorse, spawn, sideline, appalling, cold-blooded, adulation, bleeped out, censor.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Audio Task: A detective’s audio report detailing the 9 clues on the evidence board, requiring students to take structured notes on the significance of each piece of evidence in the Mangione investigation.\nPage 3 Video Task: A Sky News street interview report from NYC, paired with 8 comprehension/discussion questions and embedded YouTube comments to contrast official media with public sentiment.\n⚠️ Critical Thinking Extension Work\nThe \"Delay, Deny, Defend\" Analysis: Students read the three extracts from Jay M. Feinman’s book and actively map how these corporate insurance tactics directly correlate to the motive written on the suspect's shell casings.\nCommentary Evaluation: Students read the provided YouTube comments and debate whether the anger directed at the healthcare system validates the suspect's actions, or if violence is never an acceptable response to systemic failure.",
+        "telegramRecap": "From insurance denial tactics to a high-profile crime. Match forensic vocab, watch a Sky News report, and debate the ethics of public sympathy.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/shorts/HoqWtHeKz20"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/luigi-mangione-case-delay-deny-depose.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-17",
         "title": "Overrated Vs Underrated Jobs",
         "topics": [
