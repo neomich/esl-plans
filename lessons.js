@@ -6,6 +6,49 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-24",
+        "title": "YOLO: You Only Live Once",
+        "topics": [
+            "psychology",
+            "society",
+            "life",
+            "media",
+            "grammar"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b2",
+        "levelLabel": "B2",
+        "duration": "60-90 min",
+        "visualSource": "images/b2_yolo.jpg",
+        "keywords": "yolo: you only live once psychology society life media grammar b2",
+        "objectives": [
+            "identify and discuss 15 common \"bucket list\" activities to evaluate personal life goals and experiences",
+            "analyze 14 idiomatic expressions in the context of a classic movie summary and apply them to discuss character dynamics and personal choices",
+            "evaluate the psychology of the \"YOLO\" (You Only Live Once) mindset through a targeted podcast and formulate a personal life motto"
+        ],
+        "description": "Page 1: Bucket List Vocabulary & Personal Goals\nThe lesson opens with a visual matching task where students pair 15 bucket list phrases (e.g., splash out on luxury, sneak into a kink club, buzz your head, skinny dip, do a line) with corresponding pictures. This establishes the core vocabulary for the lesson. Students then discuss which of these activities they have already completed, which ones they wish to do someday, and brainstorm three additional things they absolutely want to achieve before they die.\n\nPage 2: Movie Idioms, YOLO Podcast & Personal Mottos\nStudents watch the trailer for the movie The Bucket List and read a summary about the main characters, Carter and Edward. They focus on 14 idioms used in the text (e.g., chalk and cheese, have money to burn, kick the bucket, hit the road, see the bigger picture) and match them to their definitions, using the summary for context clues. After discussing the movie and applying the idioms to their own lives, students are introduced to the concept of YOLO. They review target listening vocabulary, then listen to a podcast and answer 6 multiple-choice questions covering the origins of the phrase (Drake, Epicurus) and its psychological consequences. The class debates the \"YOLO\" mindset, explicitly tying it back to the riskier bucket list ideas from Page 1 (like sneaking into a club or doing a line) to distinguish between \"good\" and \"bad\" YOLO. Finally, students read famous mottos (from Steve Jobs, Robin Williams, and Vincent van Gogh), learn about Drake’s song \"The Motto,\" and draft their own personal life motto, which can be assigned as homework.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nBucket List Reality: Which of the 15 phrases on Page 1 have you actually done? Which ones are completely off-limits for you?\nCharacter Dynamics: Are Carter and Edward really chalk and cheese? Can people with completely different backgrounds become close friends?\nYOLO vs. Recklessness: Is YOLO a good reason to quit a job or move abroad, or is it just an excuse to be reckless? How do we connect crazy bucket list ideas (like doing a line) to the \"bad YOLO\" concept?\nPersonal Philosophy: If you had to explain YOLO to a 10-year-old in one sentence, what would you say? What is one decision you made where your \"future self\" will thank your \"present self\"?\n🧠 Target Lexicon & Vocabulary Focus\n15 Bucket List Phrases: Do a line, splash out on luxury, move to a foreign country, sneak into a kink club, get inked, sit at a blackjack table, buzz your head, do a passion project, skinny dip, hire an elite escort, go skydiving, confess to a crush, quit a job dramatically, invest in the stock market, meet a celebrity.\n14 Movie Idioms: Chalk and cheese, have money to burn, throw a curveball, no spring chicken, kick the bucket, last call, hit the road, bucket list, put on the back burner, be a mess, see the bigger picture, take for granted, get a wake-up call, make the most of something.\nPodcast Vocabulary: Acronym, consequences, intention, reckless, ancient Greek, seize the day.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Video Task: The official trailer for The Bucket List, used to introduce the characters and provide context for the 14 target idioms.\nPage 2 Audio Task: A podcast exploring the psychology of YOLO, featuring 6 multiple-choice questions about its pop-culture origins (Drake's \"The Motto\"), philosophical roots (Epicurus), and the difference between positive and negative risk-taking.\n⚠️ Critical Thinking Extension Work & Homework\nGood vs. Bad YOLO: Students actively categorize the wild bucket list ideas from Page 1 into \"Good YOLO\" (meaningful, life-expanding) and \"Bad YOLO\" (reckless, dangerous), justifying their choices.\nHomework Assignment: Students draft their own personal motto. They must choose or invent a short phrase that expresses their guiding principles, and write a brief paragraph explaining how they try to live by it in their daily lives.",
+        "telegramRecap": "Match bucket list phrases, watch The Bucket List trailer, learn 14 idioms, and discuss the YOLO mindset via podcast.",
+        "mediaLabel": "The video links:",
+        "links": [
+            {
+                "label": "Link 1",
+                "url": "https://www.youtube.com/watch?v=vc3mkG21ob4"
+            }
+        ],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/yolo-you-only-live-once.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-22",
         "title": "Luigi Mangione Case: Delay, Deny, Depose",
         "topics": [
