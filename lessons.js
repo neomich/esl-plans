@@ -6,6 +6,41 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-29",
+        "title": "Mickey Mouse is FREE",
+        "topics": [
+            "media",
+            "art"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Video & Audio",
+        "mediaIcon": "▶️🎵",
+        "categoryIcon": "🎓",
+        "level": "b1",
+        "levelLabel": "B1",
+        "duration": "60-90 min",
+        "visualSource": "images/b1_mickey_is_free.jpg",
+        "keywords": "mickey mouse is free media art b1",
+        "objectives": [
+            "discuss personal connections to classic cartoon characters and analyze the evolution of iconic designs over time",
+            "examine the legal and cultural impact of Mickey Mouse entering the public domain, focusing on independent horror adaptations and copyright boundaries",
+            "evaluate the ethical implications of AI-generated content featuring deceased celebrities through a targeted news report listening task and critical discussion"
+        ],
+        "description": "Page 1: Classic Characters & Personal Nostalgia\nThe lesson opens with a visual review of famous Disney characters. Students identify the figures, share which ones they loved as children versus those they still enjoy today, and discuss any recent movies or cartoons they have watched. This sets a relatable foundation by exploring how our taste in animation changes as we age and why certain characters remain culturally significant decades after their creation.\n\nPage 2: Public Domain & Indie Horror\nStudents read about the historic event on January 1, 2024, when the original 1928 version of Mickey Mouse (Steamboat Willie) entered the public domain in the United States. The text explains the \"catch\": only the black-and-white, rat-like early design is free to use, while the modern Mickey with red shorts and white gloves remains protected by Disney. Students analyze how independent creators immediately reacted by producing low-budget horror movies (e.g., Mouse Trap, Infestation) and video games that turn the cute character into a villain. They discuss why audiences love seeing innocent characters turned scary, whether these projects hurt Disney’s brand, and if it is fair for companies to own a character for nearly 100 years.\n\nPage 3: AI Mishaps & News Report Listening\nThe focus shifts to the \"Wild West\" of internet creativity, specifically the rise of AI-generated videos featuring famous characters and real people. Students watch a compilation of AI mishaps, including a Cinderella remake, a Friends-style Disney sitcom, and prank videos, debating whether these clips are funny or illegal. Following this, they study ten key vocabulary terms related to digital ethics (e.g., consent, backlash, resurrect, deceased, likeness, estate). They then listen to a news report titled \"Has the AI Dead Celebs Trend Gone Too Far?\" and answer eight multiple-choice comprehension questions about platform moderation, family approval, and UK copyright laws. The lesson concludes with a mature discussion on whether social media platforms should block AI videos of dead people and who is to blame for the spread of non-consensual digital content.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nNostalgia Check: Which Disney character did you love most as a child? Do you still like them today, or do they seem creepy now?\nHorror Appeal: Why do people love seeing cute, innocent characters like Mickey Mouse turned into villains in indie horror movies?\nAI Ethics: Should a celebrity’s family have the final say over how AI uses their face after they pass away? Would you allow people to make AI videos of you after you’re gone?\nPlatform Responsibility: Who is to blame for non-consensual AI videos: the creators, the platforms hosting them, or the millions sharing them?\n🧠 Target Lexicon & Vocabulary Focus\nCopyright Terms: Public domain, exclusive rights, independent creators, low-budget, trademark, monetize.\nAI & Ethics Vocabulary: Consent, backlash, resurrect, deceased, likeness, estate, distress, legal grey area, pay tribute, key distinction.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Reading Task: A detailed text explaining the 1928 Steamboat Willie copyright expiration, the specific visual differences between the public domain and protected versions, and examples of immediate indie horror reactions.\nPage 3 Video Task: A compilation of AI-generated video mishaps, including remakes of Cinderella and The Little Mermaid, and prank videos featuring tech CEOs.\nPage 3 Audio Task: A news report listening exercise (\"Has the AI Dead Celebs Trend Gone Too Far?\") paired with an 8-question multiple-choice comprehension check covering family approval, platform moderation, and copyright duration.\n⚠️ Critical Thinking Extension Work\nThe 100-Year Rule: Debating whether it is fair for companies like Disney to own a character for almost a century, or if cultural icons should eventually become free for everyone to reinterpret.\nThe \"Harmless\" Debate: Evaluating whether AI clips of dead celebrities are just silly memes or genuinely harmful violations of dignity, and discussing where the line should be drawn between humor and disrespect.",
+        "telegramRecap": "Is it fair to own a character forever? Read about Mickey's public domain status, watch AI mishaps, and listen to a report on digital consent.",
+        "mediaLabel": "The audio streams:",
+        "links": [],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/mickey-mouse-is-free.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-24",
         "title": "YOLO: You Only Live Once",
         "topics": [
