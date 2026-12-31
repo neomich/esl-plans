@@ -6,7 +6,14 @@
     <atom:link href="https://esl-plans.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>New ESL lesson plans and articles for teachers of adult learners. One teacher, 100+ plans, A2-C1.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:29:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <item>
+        <title>The Paradise Paradox</title>
+        <link>https://esl-plans.com/lessons/the-paradise-paradox</link>
+        <guid isPermaLink="true">https://esl-plans.com/lessons/the-paradise-paradox</guid>
+        <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        <description>Page 1: Daily Routines &amp; The &quot;Paradise&quot; Escape The lesson opens with students reading a short introduction and matching 12 everyday problems (e.g., loud neighbors, endless commuting, tight deadlines, unpaid bills) to corresponding pictures. They then examine an image of a tropical &quot;paradise&quot; presented as the ultimate c</description>
+    </item>
     <item>
         <title>Mickey Mouse is FREE</title>
         <link>https://esl-plans.com/lessons/mickey-mouse-is-free</link>
@@ -349,13 +356,6 @@
         <guid isPermaLink="true">https://esl-plans.com/lessons/dreams-decoded</guid>
         <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
         <description>&apos;Mr. Sandman&apos;, twelve common dreams and their interpretations, plus a real dream-recording device. B1-B2 listening lesson, 60-90 min.</description>
-    </item>
-    <item>
-        <title>Blackrock</title>
-        <link>https://esl-plans.com/lessons/blackrock</link>
-        <guid isPermaLink="true">https://esl-plans.com/lessons/blackrock</guid>
-        <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-        <description>The company managing $9 trillion: a short video, two alternate scenarios and a plain-English guide to global finance. B1-B2, 60-90 min.</description>
     </item>
 </channel>
 </rss>
