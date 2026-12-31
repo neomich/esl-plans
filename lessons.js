@@ -6,6 +6,43 @@
 const lessonsCatalog = [
 
     {
+        "dateAdded": "2026-12-31",
+        "title": "The Paradise Paradox",
+        "topics": [
+            "society",
+            "work",
+            "life",
+            "travel"
+        ],
+        "isFree": false,
+        "category": "general",
+        "categoryLabel": "General English",
+        "mediaType": "Audio",
+        "mediaIcon": "🎵",
+        "categoryIcon": "🎓",
+        "level": "a2-b1",
+        "levelLabel": "A2-B1",
+        "duration": "60 min",
+        "visualSource": "images/a2_paradise.jpg",
+        "keywords": "the paradise paradox society work life travel a2-b1",
+        "objectives": [
+            "identify and discuss 12 common daily stressors and evaluate the practical pros and cons of escaping to a \"paradise\" location",
+            "match and interpret five common English idioms related to travel, home, and expectations using visual prompts",
+            "analyze the concept of \"The Paradise Paradox\" through a reading text and a targeted listening task featuring three sets of expats"
+        ],
+        "description": "Page 1: Daily Routines & The \"Paradise\" Escape\nThe lesson opens with students reading a short introduction and matching 12 everyday problems (e.g., loud neighbors, endless commuting, tight deadlines, unpaid bills) to corresponding pictures. They then examine an image of a tropical \"paradise\" presented as the ultimate cliché escape from these routines. Using a set of provided target phrases (e.g., \"On the other hand, a big problem might be...\", \"After a few months, you might miss...\"), students build arguments detailing three pros and three cons of moving to paradise, actively incorporating the 12 daily routines into their reasoning.\n\nPage 2: English Sayings & The Paradise Paradox\nStudents match the first and second halves of five common English sayings (e.g., The grass is always greener on the other side, All that glitters is not gold, Wherever you go, there you are), using visual prompts to aid comprehension. They then match each completed saying to its core meaning. Next, they read a short text defining \"The Paradise Paradox\" - the false belief that a beautiful location will magically fix internal stress and real-life obligations. The core media task features an audio track with three sets of speakers (Curtis; Pavel & Toma; Derek & Ann). Students listen to where they moved, why they left home, what problems they discovered in their new locations, and which of the five sayings best fits their experience, completing a structured comprehension table. The lesson concludes with follow-up discussion questions reflecting on the speakers' choices and evaluating whether everyday routines will always catch up, no matter where you go.\n\n📄 Inside This Lesson Pack\n💬 Core Discussion Prompts & Speaking Activities\nFollowing Problems: Which of the 12 daily problems (like unpaid bills or sleepless nights) do you think follow people everywhere, even to a tropical beach?\nThe One-Year Move: If you could move anywhere in the world tomorrow for one year, where would you go, and what is the very first thing you would miss from home?\nInternal vs. External: Do you believe changing your location can fix internal stress, or do everyday routines and personal problems always catch up with you?\nImmediate Changes: What small changes can we make in our everyday lives right now so we don't feel the constant need to escape to \"paradise\"?\n🧠 Target Lexicon & Vocabulary Focus\n12 Daily Routines: Loud neighbors, traffic jams, rising prices, tight deadlines, endless commuting, bad weather, rushed mornings, crowded subways, sleepless nights, unpaid bills, long meetings, boring routines.\nPros & Cons Phrases: \"One good thing about living in paradise is...\", \"On the other hand, a big problem might be...\", \"The hard part is that...\", \"You don't have to worry about...\", \"After a few months, you might miss...\"\n5 English Sayings: The grass is always greener on the other side, All that glitters is not gold, Wherever you go, there you are, East or West, home is best, A change is as good as a rest.\n🎧 Multimedia & Authentic Materials Included\nPage 2 Audio Task: A targeted listening exercise featuring three sets of speakers (Curtis; Pavel & Toma; Derek & Ann) discussing their relocation experiences, paired with a 4-column comprehension table (Where they moved, Why they left, Problems found, Matching saying).\n⚠️ Critical Thinking Extension Work\nThe Paradox Evaluation: Students analyze the \"Paradise Paradox\" text to determine if changing geography actually changes internal feelings, debating whether the \"magic solution\" of moving is just an illusion.\nSaying Application: Students actively evaluate the expats' stories to justify why a specific English saying (like \"Wherever you go, there you are\") perfectly captures the hidden reality of their new lives in paradise.",
+        "telegramRecap": "Explore the Paradise Paradox, match English idioms, and listen to expats discuss the hidden problems of moving to beautiful places.",
+        "mediaLabel": "The audio streams:",
+        "links": [],
+        "hasPdf": true,
+        "hasAudio": true,
+        "hasRar": true,
+        "previewUrl": "https://pub-fbab04fc1d254b1a934ef7b6ec357a1a.r2.dev/previews/the-paradise-paradox.pdf"
+    },
+
+
+
+    {
         "dateAdded": "2026-12-29",
         "title": "Mickey Mouse is FREE",
         "topics": [
